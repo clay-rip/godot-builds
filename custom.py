@@ -1,6 +1,5 @@
 production = "yes"
 disable_3d = "yes"
-optimize = "size_extra"
 minizip = "no"
 brotli = "no"
 vulkan = "no"
